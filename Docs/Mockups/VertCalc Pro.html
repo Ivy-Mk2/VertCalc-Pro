@@ -1,0 +1,972 @@
+<!DOCTYPE html>
+<!-- saved from url=(0303)https://e840d2cb-6be3-4ecb-8af0-b5eae8037af6.claudeusercontent.com/v1/design/projects/e840d2cb-6be3-4ecb-8af0-b5eae8037af6/serve/VertCalcPro-print.html?t=63e57623be11f264ee550a19a138d3ed74ff9085d84cac200a7af32f0396ee35.cb0ab11b-a4fd-43bd-86b9-254b1f518b5f.936f7b26-aa2e-41c7-a074-78ddcfece804.1778018819 -->
+<html lang="es" data-lt-installed="true"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<style data-omelette-injected="">html,body{background:transparent}</style><script data-omelette-injected="">(()=>{var j=["https://claude.ai","https://preview.claude.ai","https://eap-omelette.claude.ai"];var x=true;var S=30000;var f=3000;document.addEventListener("DOMContentLoaded",()=>{const H=window.Babel;const G="om-src-id";if(H&&H.registerPlugin&&!(H.availablePlugins&&H.availablePlugins[G])){H.registerPlugin(G,({types:Y})=>({visitor:{JSXOpeningElement(U,Q){const J=U.node;if(J.name&&J.name.type==="JSXMemberExpression")return;for(let V=0;V<J.attributes.length;V++){const L=J.attributes[V];if(L.type==="JSXAttribute"&&L.name&&L.name.name==="data-om-id")return}const W=Q.file&&Q.file.opts&&Q.file.opts.filename||"?";const Z=J.loc&&J.loc.start;const z=`jsx:${W}:${J.start??0}:${Z?Z.line:0}:${Z?Z.column+1:0}`;J.attributes.push(Y.jsxAttribute(Y.jsxIdentifier("data-om-id"),Y.stringLiteral(z)))}}}))}const k="om-text-extract";let A=false;if(x&&H&&H.registerPlugin&&!(H.availablePlugins&&H.availablePlugins[k])){const Y=window.React;if(Y&&Y.useSyncExternalStore&&Y.createElement){A=true;const U={};const Q=new Set;let J=0;window.__omTextO=U;window.__omTextSet=(z)=>{for(const V in z){const L=z[V];if(L==null)delete U[V];else U[V]=L}J++;Q.forEach((V)=>V())};const W=(z)=>{Q.add(z);return()=>Q.delete(z)};const Z=()=>J;window.__OmT=function z(V){Y.useSyncExternalStore(W,Z,Z);return Y.createElement("span",{"data-om-text":V.i,className:"__om-t"},V.i in U?U[V.i]:V.children)};H.registerPlugin(k,({types:z})=>{const V={style:1,script:1,noscript:1,textarea:1,title:1,option:1,text:1,tspan:1,textPath:1};const L={placeholder:1,alt:1,title:1,label:1,"aria-label":1,"aria-description":1,"aria-placeholder":1};const _=($,C)=>z.logicalExpression("??",z.memberExpression(z.logicalExpression("||",z.memberExpression(z.identifier("window"),z.identifier("__omTextO")),z.objectExpression([])),z.stringLiteral($),true),C);const E=($)=>$.file&&$.file.opts&&$.file.opts.filename||"?";const B=($)=>$.file&&$.file.code||"";const b=($,C)=>{const X=(F)=>F&&F.start!=null&&F.end!=null&&(F.type==="StringLiteral"||F.type==="TemplateLiteral"&&F.expressions.length===0)?[F.start,F.end]:null;const N=X(C);if(N)return N;if(C&&C.type==="Identifier"){const F=$.scope.getBinding(C.name);if(F&&F.constant&&F.path.node.type==="VariableDeclarator"){return X(F.path.node.init)}}return null};const m=($,C,X)=>{const N=$.node;let F=false;const w=(K,q)=>{F=true;return z.jsxElement(z.jsxOpeningElement(z.jsxIdentifier("__OmT"),[z.jsxAttribute(z.jsxIdentifier("i"),z.stringLiteral(K))],false),z.jsxClosingElement(z.jsxIdentifier("__OmT")),[q],false)};const D=N.children.map((K)=>{if(K.type==="JSXText"){if(K.start==null||K.end==null)return K;const q=X.slice(K.start,K.end);const M=q.length-q.trimStart().length;const R=q.length-q.trimEnd().length;if(M+R>=q.length)return K;return w(`txt:${C}:${K.start+M}:${K.end-R}`,K)}if(K.type==="JSXExpressionContainer"){const q=b($,K.expression);if(q)return w(`str:${C}:${q[0]}:${q[1]}`,K)}return K});if(F)N.children=D};return{visitor:{JSXOpeningElement($,C){const X=$.node;const N=E(C);const F={};for(let w=0;w<X.attributes.length;w++){const D=X.attributes[w];if(D.type!=="JSXAttribute"||!D.name)continue;const K=D.name.name;if(!L[K])continue;if(!D.value||D.value.type!=="StringLiteral")continue;if(D.value.start==null||D.value.end==null)continue;const q=`txt:${N}:${D.value.start}:${D.value.end}`;F[K]=q;D.value=z.jsxExpressionContainer(_(q,z.stringLiteral(D.value.value)))}if(Object.keys(F).length){X.attributes.push(z.jsxAttribute(z.jsxIdentifier("data-om-text-attrs"),z.stringLiteral(JSON.stringify(F))))}},JSXElement($,C){const X=$.node.openingElement;const N=X&&X.name&&X.name.name;if(N==="__OmT")return;if(typeof N==="string"&&V[N])return;m($,E(C),B(C))},JSXFragment($,C){m($,E(C),B(C))}}}})}}const u=A?["transform-react-jsx-source",G,k]:["transform-react-jsx-source",G];document.querySelectorAll('script[type="text/babel"],script[type="text/jsx"]').forEach((Y,U)=>{const Q=Y.getAttribute("data-plugins")||"";const J=u.filter((W)=>Q.indexOf(W)<0);if(J.length){Y.setAttribute("data-plugins",Q?`${Q},${J.join(",")}`:J.join(","))}if(!Y.hasAttribute("data-filename")){Y.setAttribute("data-filename",Y.getAttribute("src")||`inline-${U}`)}})});var y=window.parent;if(y&&y!==window){const H=(Q,J)=>{try{y.postMessage({__omelette_log:true,type:Q,data:J},"*")}catch{}};["log","warn","error"].forEach((Q)=>{const J=console[Q];console[Q]=(...W)=>{const Z=W.map((z)=>{try{return typeof z==="object"?JSON.stringify(z):String(z)}catch{try{return String(z)}catch{return"[unstringifiable]"}}}).join(" ");H(Q,Z);J.apply(console,W)}});window.addEventListener("error",(Q)=>{const J=Q.target;if(J&&J!==window&&J.tagName){const W=J.src||J.href||"";H("resource_error",`${J.tagName} failed to load: ${W}`)}else{H("error",`${Q.message||"Unknown error"} at ${Q.filename||"?"}:${Q.lineno||0}:${Q.colno||0}`)}},true);window.addEventListener("unhandledrejection",(Q)=>{const J=Q.reason;const W=J instanceof Error?`${J.message} ${J.stack}`:String(J);H("error",`Unhandled rejection: ${W}`)});const G=()=>{try{y.postMessage({type:"omelette:height",height:document.documentElement.scrollHeight},"*")}catch{}};if(document.readyState==="complete")G();else window.addEventListener("load",G);if(window.ResizeObserver)new ResizeObserver(G).observe(document.documentElement);const k={};let A=0;window.claude={complete(Q){return new Promise((J,W)=>{if(!j.length){W(new Error("claude.complete: no parent origin"));return}const Z=`c${++A}`;const z=()=>setTimeout(()=>{delete k[Z];W(new Error(`claude.complete: no data for ${S/1000}s`))},S);const V=z();k[Z]={resolve:J,reject:W,text:"",t:V,arm:z};try{for(const L of j){y.postMessage({__om_api:true,id:Z,body:Q},L)}}catch(L){clearTimeout(V);delete k[Z];W(L)}})}};const u={};let Y=0;window.omelette={writeFile:(Q,J)=>new Promise((W,Z)=>{if(!j.length){W();return}const z=`f${++Y}`;const V=setTimeout(()=>{delete u[z];W()},f);u[z]={resolve:W,reject:Z,t:V};try{for(const L of j){y.postMessage({__om_file:true,id:z,op:"write",path:Q,content:J},L)}}catch{clearTimeout(V);delete u[z];W()}})};const U=(Q)=>{try{return JSON.stringify(Q)}catch{return JSON.stringify(String(Q))}};window.addEventListener("message",(Q)=>{if(j.indexOf(Q.origin)<0)return;if(Q.source!==y)return;const J=Q.data;if(!J)return;if(J.__om_file_r){const z=u[J.id];if(!z)return;clearTimeout(z.t);delete u[J.id];if(J.ok)z.resolve();else z.reject(new Error(J.error||"write failed"));return}if(J.__om_api_r){const z=k[J.id];if(!z)return;if(J.error!=null){clearTimeout(z.t);delete k[J.id];z.reject(new Error(J.error));return}if(J.chunk!=null){clearTimeout(z.t);z.t=z.arm();z.text+=J.chunk;return}if(J.done){clearTimeout(z.t);delete k[J.id];z.resolve(J.text!=null?J.text:z.text);return}return}if(!J.__om_eval)return;const W=J;const Z=(z)=>{Q.source.postMessage({...z,__om_eval_r:1,id:W.id},Q.origin)};try{const z=(0,eval)(W.code);if(z&&typeof z.then==="function"){z.then((V)=>Z({ok:1,v:U(V)}),(V)=>Z({ok:0,e:String(V)}))}else{Z({ok:1,v:U(z)})}}catch(z){Z({ok:0,e:String(z)})}})}})();
+</script>
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VertCalc Pro — Print</title>
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<link href="./VertCalc Pro — Print_files/css2" rel="stylesheet">
+<style>
+:root{
+  --bg: #f6f7fb;
+  --surface: #ffffff;
+  --surface-2: #f1f3f9;
+  --border: #e5e8f0;
+  --border-strong: #d5dae6;
+  --ink: #0f1626;
+  --ink-2: #3b455c;
+  --muted: #6b7590;
+  --muted-2: #8892a8;
+  --primary: #2f56ff;
+  --primary-600: #2446e0;
+  --primary-50: #eef2ff;
+  --primary-100: #dbe3ff;
+  --success: #138a5a;
+  --success-600: #0f7249;
+  --success-50: #e5f6ee;
+  --danger: #c5313a;
+  --danger-50: #fdecee;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0; -webkit-print-color-adjust: exact; print-color-adjust: exact;}
+body{
+  font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  background: #eef1f7;
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  letter-spacing: -0.005em;
+}
+.mono{font-family:'JetBrains Mono', monospace; letter-spacing:0}
+
+/* Print page setup: portrait Letter, two phone frames per page side-by-side feels best for a phone app */
+@page{ size: Letter portrait; margin: 0.5in; }
+
+.print-doc{
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+}
+.cover{
+  background: linear-gradient(160deg, #2f56ff 0%, #0c1640 100%);
+  color:#fff;
+  border-radius: 24px;
+  padding: 56px 48px;
+  margin-bottom: 32px;
+  break-after: page;
+  position:relative; overflow:hidden;
+  min-height: 720px;
+  display:flex; flex-direction:column; justify-content:space-between;
+}
+.cover h1{font-size:58px; font-weight:800; letter-spacing:-.03em; margin:0; line-height:1.05}
+.cover .sub{font-size:18px; opacity:.85; max-width:500px; margin-top:18px}
+.cover .meta{font-size:12px; letter-spacing:.18em; text-transform:uppercase; opacity:.7}
+.cover .brand{display:inline-flex; align-items:center; gap:10px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; font-size:13px}
+.cover .brand .glyph{width:30px;height:30px;border-radius:9px;background:#fff;color:#2f56ff;display:inline-flex;align-items:center;justify-content:center;font-weight:800}
+.cover .features{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:auto}
+.cover .feat{padding:14px 16px; background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.16); border-radius:14px}
+.cover .feat b{display:block; font-size:14px; margin-bottom:4px}
+.cover .feat span{font-size:12px; opacity:.75}
+
+.page-header{
+  display:flex; align-items:center; justify-content:space-between;
+  margin: 12px 0 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+.page-header .label{font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); font-weight:700}
+.page-header .num{font-size:11px; color:var(--muted); font-family:'JetBrains Mono', monospace}
+
+.section-page{
+  break-before: page;
+  padding-top: 8px;
+}
+.section-page:first-of-type{break-before: auto}
+
+.layout{
+  display:grid;
+  grid-template-columns: 360px 1fr;
+  gap: 36px;
+  align-items:start;
+}
+
+/* Phone frame */
+.app-frame{
+  width: 360px;
+  background: var(--surface);
+  border-radius: 28px;
+  box-shadow: 0 24px 48px -20px rgba(15,22,38,.18), 0 1px 2px rgba(15,22,38,.04);
+  border: 1px solid var(--border);
+  overflow:hidden;
+  break-inside: avoid;
+}
+.app-top{
+  display:flex; align-items:center; justify-content:space-between;
+  padding: 12px 16px 4px;
+  color: var(--muted);
+  font-size: 11px; font-weight:500;
+}
+.app-top .dot{width:6px;height:6px;border-radius:999px;background:var(--success);display:inline-block;margin-right:6px}
+
+.screen{padding: 4px 16px 16px}
+
+h1,h2,h3,h4{margin:0; letter-spacing:-.02em}
+.eyebrow{font-size:10px; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color: var(--muted); margin-bottom:8px}
+
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:8px;
+  border:1px solid transparent; font-family:inherit; font-weight:600; font-size:13px;
+  padding: 11px 14px; border-radius: 11px; line-height:1;
+}
+.btn-primary{background:var(--primary); color:#fff}
+.btn-success{background:var(--success); color:#fff}
+.btn-ghost{background:var(--surface); color:var(--ink-2); border-color:var(--border)}
+.btn-danger-ghost{background:var(--surface); color:var(--danger); border-color:var(--border)}
+.btn-block{width:100%}
+
+.iconbtn{
+  width:34px;height:34px;border-radius:11px;border:1px solid var(--border); background:var(--surface);
+  display:inline-flex;align-items:center;justify-content:center; color:var(--ink-2);
+}
+
+.card{
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 14px;
+  margin-bottom: 10px;
+}
+.card-title{font-size:11px; font-weight:600; color:var(--muted); letter-spacing:.08em; text-transform:uppercase; margin-bottom:10px}
+
+.field{display:flex; flex-direction:column; gap:5px; margin-bottom:8px}
+.field label{font-size:11.5px; font-weight:500; color:var(--ink-2)}
+.field .hint{font-size:10px; color:var(--muted-2)}
+.input{
+  width:100%; font-family:inherit; font-size:13px; color:var(--ink);
+  background: var(--surface-2); border: 1px solid transparent;
+  border-radius: 10px; padding: 10px 12px;
+  display:flex; align-items:center; justify-content:space-between;
+}
+.input .suffix{font-size:11px; color:var(--muted); font-weight:500}
+.input.placeholder{color:#a3aac0}
+
+.seg{
+  display:grid; grid-template-columns: 1fr 1fr;
+  padding: 3px; background: var(--surface-2); border-radius: 10px; gap: 3px;
+}
+.seg .opt{
+  padding: 8px 10px; text-align:center; border-radius: 8px;
+  font-size: 12px; font-weight:600; color: var(--ink-2);
+  display:flex; align-items:center; justify-content:center; gap:6px;
+}
+.seg .opt.active{background:#fff; color:var(--primary); box-shadow: 0 1px 2px rgba(15,22,38,.06)}
+.seg .swatch{width:7px;height:7px;border-radius:999px;background:#c4cbde}
+.seg .opt.active .swatch{background:var(--primary)}
+
+.result{
+  border-radius: 14px; padding: 14px;
+  border: 1px solid #bfe8d2;
+  background: linear-gradient(180deg, #ecfaf2 0%, #f8fdfb 100%);
+  margin-bottom: 10px;
+}
+.result .row{display:flex; align-items:baseline; justify-content:space-between}
+.result .k{font-size:11px; color:var(--muted); font-weight:500}
+.result .v{font-size: 26px; font-weight:700; letter-spacing:-.02em}
+.result .unit{font-size:12px; color: var(--ink-2); font-weight:500; margin-left:4px}
+.result .check{
+  width:24px;height:24px;border-radius:999px;background:var(--success); color:#fff;
+  display:inline-flex;align-items:center;justify-content:center;
+}
+.break{display:flex; flex-direction:column; gap:5px; border-top:1px dashed #cbe3d6; margin-top:8px; padding-top:8px}
+.break .line{display:flex; justify-content:space-between; font-size:11px; color:var(--ink-2)}
+.break .line b{color:var(--ink); font-weight:600; font-family:'JetBrains Mono',monospace}
+
+.actions{display:grid; grid-template-columns: 1fr 1fr; gap:6px; margin-top:8px}
+.actions .full{grid-column: 1 / -1}
+
+.page-head{display:flex; align-items:center; gap:8px; padding: 4px 0 12px}
+.page-head .title{flex:1; text-align:center}
+.page-head h2{font-size:15px; font-weight:700}
+.page-head .formula{font-size:10px; color:var(--muted); font-family:'JetBrains Mono', monospace; margin-top:2px}
+
+.stepper{display:flex; gap:5px; margin-bottom:5px}
+.stepper .step{flex:1; height: 3px; border-radius:999px; background: var(--border)}
+.stepper .step.done{background: var(--primary)}
+.stepper-labels{display:flex; justify-content:space-between; font-size:9px; color:var(--muted); margin-bottom:10px; letter-spacing:.08em; text-transform:uppercase; font-weight:600}
+
+.tabbar{
+  display:grid; grid-template-columns: repeat(4,1fr);
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+  padding: 8px 6px;
+}
+.tabbar .tab{display:flex; flex-direction:column; align-items:center; gap:3px; font-size: 9px; font-weight:600; color: var(--muted-2); padding: 4px 2px; letter-spacing:.04em}
+.tabbar .tab.active{color: var(--primary)}
+
+/* Notes panel (right column) */
+.notes{
+  padding: 10px 0;
+}
+.notes h2{font-size:30px; font-weight:800; letter-spacing:-.02em; margin-bottom:6px}
+.notes .kicker{font-size:11px; letter-spacing:.18em; text-transform:uppercase; color:var(--primary); font-weight:700; margin-bottom:8px}
+.notes .lede{font-size:14px; color:var(--ink-2); line-height:1.5; max-width: 540px; margin-bottom:18px}
+.notes .grid{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+.notes .item{
+  border:1px solid var(--border); border-radius:14px; padding:14px; background:#fff;
+}
+.notes .item .h{font-size:12px; font-weight:700; margin-bottom:4px; display:flex; align-items:center; gap:6px}
+.notes .item .b{font-size:11.5px; color:var(--ink-2); line-height:1.45}
+.notes .item .pill{display:inline-block; font-family:'JetBrains Mono',monospace; font-size:10.5px; padding:3px 7px; border-radius:6px; background:var(--primary-50); color:var(--primary-600); border:1px solid #dbe3ff; margin-top:6px}
+.notes .formula-card{
+  border:1px solid var(--border); border-radius:14px; padding:14px; background:#fff;
+  margin-top:14px;
+}
+.notes .formula-card .eq{
+  font-family:'JetBrains Mono',monospace; font-size:14px; color:var(--ink);
+  background:var(--surface-2); padding:10px 12px; border-radius:10px; margin-top:6px;
+}
+
+/* Hero section thumb (Home) */
+.home-hero{
+  position:relative; border-radius: 22px; overflow:hidden;
+  padding: 16px; color:#fff; min-height: 180px;
+  display:flex; flex-direction:column; justify-content:flex-end;
+  background: linear-gradient(180deg, rgba(10,18,44,.1) 0%, rgba(10,18,44,.65) 100%), radial-gradient(120% 80% at 0% 0%, #3a67ff 0%, #1b2d7a 60%, #0c1640 100%);
+}
+.home-hero .brand-mark{display:inline-flex; align-items:center; gap:6px; font-size:10px; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:#cfd8ff}
+.home-hero .brand-mark .glyph{width:18px;height:18px;border-radius:6px; background:linear-gradient(135deg, #fff 0%, #c7d1ff 100%); display:inline-flex;align-items:center;justify-content:center; color:#2f56ff; font-weight:800; font-size:9px}
+.home-hero h1{font-size: 22px; font-weight:800; letter-spacing:-.03em; margin-top:8px}
+.home-hero p{opacity:.8; font-size:11px; margin:6px 0 0; max-width:90%}
+
+.mods{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:14px}
+.mod{
+  padding: 12px; background: var(--surface);
+  border: 1px solid var(--border); border-radius: 14px;
+  display:flex; flex-direction:column; gap:8px;
+}
+.mod .thumb{
+  height: 44px; border-radius: 8px; background: var(--surface-2);
+  display:flex; align-items:center; justify-content:center;
+}
+.mod .ttl{font-size:12px; font-weight:700; color:var(--ink)}
+.mod .sub{font-size:10px; color:var(--muted)}
+
+.tips{
+  display:flex; gap:8px; margin-top:12px;
+  padding:10px 12px; border-radius:12px;
+  background: var(--surface-2);
+  font-size:10.5px; color:var(--ink-2);
+  align-items:flex-start;
+}
+.tips .ic{color:var(--primary); flex-shrink:0; margin-top:1px}
+
+/* H-Q chart */
+.chart-box{
+  background: linear-gradient(180deg, #fafbff 0%, #f3f5fb 100%);
+  border:1px solid var(--border);
+  border-radius: 12px;
+  height: 180px;
+  padding: 8px;
+}
+.chart-box svg{width:100%;height:100%}
+
+.points{display:flex; flex-direction:column; gap:5px; margin-top:6px}
+.point{
+  display:flex; align-items:center; gap:8px;
+  padding: 6px 8px; background: var(--surface-2); border-radius: 8px; font-size: 11px;
+}
+.point .idx{
+  width:18px;height:18px;border-radius:999px; background:#fff; border:1px solid var(--border);
+  display:inline-flex;align-items:center;justify-content:center; font-size:9px; font-weight:600; color:var(--muted)
+}
+.point .vals{flex:1; display:flex; gap:10px; font-family:'JetBrains Mono',monospace}
+.point .vals b{color:var(--ink); font-weight:600}
+
+.diagram{
+  background: var(--surface-2); border-radius: 12px;
+  padding: 8px; display:flex; justify-content:center;
+}
+
+.formula-chip{
+  display:inline-flex; align-items:center; padding: 3px 7px; border-radius: 999px;
+  background: var(--primary-50); color: var(--primary-600);
+  font-family:'JetBrains Mono', monospace; font-size: 10px;
+  border: 1px solid #dbe3ff;
+}
+
+.footer-note{
+  margin-top: 20px; padding-top: 12px;
+  border-top: 1px solid var(--border);
+  font-size: 10px; color: var(--muted);
+  display:flex; justify-content:space-between;
+}
+
+/* svg icon helpers */
+.ic{display:inline-block; vertical-align:middle}
+
+@media print{
+  body{background:#fff}
+  .print-doc{padding:0; max-width:none}
+  .cover{margin-bottom:0}
+  .section-page{padding-top:0}
+}
+</style>
+</head>
+<body>
+<div class="print-doc">
+
+<!-- ============ COVER ============ -->
+<section class="cover">
+  <div class="brand">
+    <span class="glyph">V</span>
+    VertCalc Pro
+  </div>
+  <div>
+    <div class="meta" style="margin-bottom:14px">Aplicación móvil · Hidráulica</div>
+    <h1>Cálculo hidráulico,<br>simple.</h1>
+    <p class="sub">Diseño de aplicación para el cálculo de caudal, carga y curvas H–Q en vertederos rectangulares, triangulares y trapezoidales.</p>
+  </div>
+  <div class="features">
+    <div class="feat"><b>4 módulos</b><span>Rectangular, triangular, trapezoidal y curva H vs Q</span></div>
+    <div class="feat"><b>Cálculo bidireccional</b><span>Resuelve para Q dado H, o para H dado Q</span></div>
+    <div class="feat"><b>Curvas potenciales</b><span>Ajuste Q = a·Hⁿ por mínimos cuadrados log-log</span></div>
+    <div class="feat"><b>Reportes</b><span>Resultados con desglose intermedio listos para exportar</span></div>
+  </div>
+</section>
+
+<!-- ============ HOME ============ -->
+<section class="section-page">
+  <div class="page-header">
+    <div>
+      <div class="label">01 · Inicio</div>
+    </div>
+    <div class="num">VertCalcPro / Home</div>
+  </div>
+  <div class="layout">
+    <div class="app-frame">
+      <div class="app-top"><span><span class="dot"></span>VertCalc Pro · v2</span><span>Inicio</span></div>
+      <div class="screen">
+        <div class="home-hero">
+          <div class="brand-mark"><span class="glyph">V</span>VertCalc Pro</div>
+          <h1>Cálculo hidráulico, simple.</h1>
+          <p>Caudal, carga y curvas H–Q para vertederos rectangulares, triangulares y trapezoidales.</p>
+        </div>
+        <div class="eyebrow" style="margin-top:14px">Módulos</div>
+        <div class="mods">
+          <div class="mod">
+            <div class="thumb">
+              <svg width="80" height="36" viewBox="0 0 120 56"><rect x="10" y="8" width="100" height="40" rx="3" fill="#eef2ff"></rect><path d="M10 28 L45 28 L45 18 L75 18 L75 28 L110 28" stroke="#2f56ff" stroke-width="2" fill="none"></path><path d="M10 28 L110 28" stroke="#b9c4e9" stroke-width="1" stroke-dasharray="2 3"></path></svg>
+            </div>
+            <div><div class="ttl">Rectangular</div><div class="sub">Con/sin contracciones</div></div>
+          </div>
+          <div class="mod">
+            <div class="thumb">
+              <svg width="80" height="36" viewBox="0 0 120 56"><rect x="10" y="8" width="100" height="40" rx="3" fill="#eef2ff"></rect><path d="M10 28 L50 28 L60 14 L70 28 L110 28" stroke="#2f56ff" stroke-width="2" fill="none"></path></svg>
+            </div>
+            <div><div class="ttl">Triangular</div><div class="sub">Ángulo θ variable</div></div>
+          </div>
+          <div class="mod">
+            <div class="thumb">
+              <svg width="80" height="36" viewBox="0 0 120 56"><rect x="10" y="8" width="100" height="40" rx="3" fill="#eef2ff"></rect><path d="M10 28 L42 28 L50 16 L70 16 L78 28 L110 28" stroke="#2f56ff" stroke-width="2" fill="none"></path></svg>
+            </div>
+            <div><div class="ttl">Trapezoidal</div><div class="sub">Cipolletti</div></div>
+          </div>
+          <div class="mod">
+            <div class="thumb">
+              <svg width="80" height="36" viewBox="0 0 120 56"><rect x="10" y="8" width="100" height="40" rx="3" fill="#eef2ff"></rect><path d="M14 44 C 40 44, 55 22, 106 12" stroke="#2f56ff" stroke-width="2" fill="none"></path><circle cx="30" cy="38" r="2" fill="#2f56ff"></circle><circle cx="52" cy="28" r="2" fill="#2f56ff"></circle><circle cx="78" cy="20" r="2" fill="#2f56ff"></circle><circle cx="100" cy="14" r="2" fill="#2f56ff"></circle></svg>
+            </div>
+            <div><div class="ttl">Curva H vs Q</div><div class="sub">Ajuste e interpolación</div></div>
+          </div>
+        </div>
+        <div class="tips">
+          <span class="ic">ⓘ</span>
+          <div><b>Consejo.</b> Ingresa la carga <span class="mono">H</span> en metros. Los coeficientes se estiman automáticamente cuando corresponde.</div>
+        </div>
+      </div>
+      <div class="tabbar">
+        <div class="tab active">⌂ Inicio</div>
+        <div class="tab">▦ Cálculo</div>
+        <div class="tab">📈 Curva</div>
+        <div class="tab">⚙ Ajustes</div>
+      </div>
+    </div>
+    <div class="notes">
+      <div class="kicker">Pantalla principal</div>
+      <h2>Punto de entrada al cálculo.</h2>
+      <p class="lede">La pantalla de inicio orienta al usuario hacia uno de los cuatro módulos disponibles. Cada tarjeta muestra un diagrama esquemático del tipo de vertedero, el nombre del módulo y un subtítulo descriptivo.</p>
+      <div class="grid">
+        <div class="item">
+          <div class="h">Hero ilustrado</div>
+          <div class="b">Encabezado oscuro con marca, claim y descripción corta. Establece el tono profesional sin recurrir a stock photography.</div>
+        </div>
+        <div class="item">
+          <div class="h">4 módulos en grid 2×2</div>
+          <div class="b">Iconografía esquemática original de cada vertedero. Hover suave + sombra sutil al pasar.</div>
+        </div>
+        <div class="item">
+          <div class="h">Banner de consejo</div>
+          <div class="b">Recuerda al usuario las unidades esperadas y que los coeficientes pueden estimarse automáticamente.</div>
+        </div>
+        <div class="item">
+          <div class="h">Tab bar inferior</div>
+          <div class="b">Inicio · Cálculo · Curva · Ajustes. La pestaña de Cálculo abre el último módulo usado.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RECTANGULAR ============ -->
+<section class="section-page">
+  <div class="page-header">
+    <div class="label">02 · Vertedero rectangular</div>
+    <div class="num">VertCalcPro / Rectangular</div>
+  </div>
+  <div class="layout">
+    <div class="app-frame">
+      <div class="app-top"><span><span class="dot"></span>VertCalc Pro · v2</span><span>Rectangular</span></div>
+      <div class="screen">
+        <div class="page-head">
+          <div class="iconbtn">←</div>
+          <div class="title">
+            <h2>Vertedero Rectangular</h2>
+            <div class="formula">Q = ⅔·Cd·L·√(2g)·H^(3/2)</div>
+          </div>
+          <div style="width:34px"></div>
+        </div>
+        <div class="stepper"><div class="step done"></div><div class="step done"></div><div class="step done"></div></div>
+        <div class="stepper-labels"><span>Datos</span><span>Cálculo</span><span>Resultado</span></div>
+
+        <div class="card">
+          <div class="card-title">Datos de entrada</div>
+          <div class="field">
+            <label>Tipo de vertedero</label>
+            <div class="input"><span>Rectangular sin contracciones</span><span class="suffix">▾</span></div>
+          </div>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px">
+            <div class="field"><label>Carga H</label><div class="input"><span>0.150</span><span class="suffix">m</span></div></div>
+            <div class="field"><label>Cresta L</label><div class="input"><span>0.030</span><span class="suffix">m</span></div></div>
+            <div class="field"><label>Ancho canal B</label><div class="input"><span>0.230</span><span class="suffix">m</span></div></div>
+            <div class="field"><label>Altura P</label><div class="input"><span>0.080</span><span class="suffix">m</span></div></div>
+            <div class="field"><label>Contracciones n</label><div class="input"><span>0</span><span class="suffix"></span></div></div>
+            <div class="field"><label>Coeficiente Cd</label><div class="input"><span>0.62</span><span class="suffix"></span></div></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">¿Qué deseas calcular?</div>
+          <div class="seg">
+            <div class="opt active"><span class="swatch"></span>Caudal (Q)</div>
+            <div class="opt"><span class="swatch"></span>Carga (H)</div>
+          </div>
+        </div>
+
+        <div class="btn btn-primary btn-block" style="margin:8px 0">▦ Calcular</div>
+
+        <div class="result">
+          <div class="row"><span class="k">Caudal calculado</span><span class="check">✓</span></div>
+          <div><span class="v mono">0.0021</span><span class="unit">m³/s</span></div>
+          <div class="break">
+            <div class="line"><span>Longitud efectiva Le</span><b>0.0285</b></div>
+            <div class="line"><span>√(2g)</span><b>4.4294</b></div>
+            <div class="line"><span>H^(3/2)</span><b>0.05809</b></div>
+          </div>
+        </div>
+
+        <div class="actions">
+          <div class="btn btn-ghost">⌫ Limpiar</div>
+          <div class="btn btn-success">📄 Reporte</div>
+          <div class="btn btn-danger-ghost full">← Regresar al menú</div>
+        </div>
+      </div>
+      <div class="tabbar">
+        <div class="tab">⌂ Inicio</div>
+        <div class="tab active">▦ Cálculo</div>
+        <div class="tab">📈 Curva</div>
+        <div class="tab">⚙ Ajustes</div>
+      </div>
+    </div>
+    <div class="notes">
+      <div class="kicker">Módulo 1</div>
+      <h2>Rectangular.</h2>
+      <p class="lede">Aplica la fórmula clásica de Francis. Soporta vertederos sin contracciones (n=0) y con contracciones laterales (n=2), ajustando la longitud efectiva Le = L − 0.1·n·H.</p>
+      <div class="formula-card">
+        <div style="font-size:11px; color:var(--muted); font-weight:600; letter-spacing:.08em; text-transform:uppercase">Ecuación principal</div>
+        <div class="eq">Q = (2/3) · Cd · L<sub>e</sub> · √(2g) · H^(3/2)</div>
+      </div>
+      <div class="grid" style="margin-top:14px">
+        <div class="item">
+          <div class="h">Selector de tipo</div>
+          <div class="b">Cambia entre con/sin contracciones; el campo n se habilita o se bloquea automáticamente.</div>
+        </div>
+        <div class="item">
+          <div class="h">Cálculo bidireccional</div>
+          <div class="b">El selector segmentado permite resolver para Q (dado H) o para H (dado un Q objetivo).</div>
+        </div>
+        <div class="item">
+          <div class="h">Tarjeta de resultado</div>
+          <div class="b">Valor principal con unidades y desglose de magnitudes intermedias para verificación.</div>
+        </div>
+        <div class="item">
+          <div class="h">Stepper visual</div>
+          <div class="b">Indica el avance Datos → Cálculo → Resultado en el encabezado de cada módulo.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRIANGULAR ============ -->
+<section class="section-page">
+  <div class="page-header">
+    <div class="label">03 · Vertedero triangular</div>
+    <div class="num">VertCalcPro / Triangular</div>
+  </div>
+  <div class="layout">
+    <div class="app-frame">
+      <div class="app-top"><span><span class="dot"></span>VertCalc Pro · v2</span><span>Triangular</span></div>
+      <div class="screen">
+        <div class="page-head">
+          <div class="iconbtn">←</div>
+          <div class="title">
+            <h2>Vertedero Triangular</h2>
+            <div class="formula">Q = (8/15)·Cd·√(2g)·tan(θ/2)·H^(5/2)</div>
+          </div>
+          <div style="width:34px"></div>
+        </div>
+        <div class="stepper"><div class="step done"></div><div class="step done"></div><div class="step done"></div></div>
+        <div class="stepper-labels"><span>Datos</span><span>Cálculo</span><span>Resultado</span></div>
+
+        <div class="card">
+          <div class="card-title">Datos de entrada</div>
+          <div class="field">
+            <label>Ángulo θ</label>
+            <div class="input"><span>90° (estándar)</span><span class="suffix">▾</span></div>
+            <div class="hint">Vertedero de pared delgada, sección triangular (V-notch).</div>
+          </div>
+          <div class="field">
+            <label>Carga sobre vertedero H</label>
+            <div class="input"><span>0.150</span><span class="suffix">m</span></div>
+          </div>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px">
+            <div class="field"><label>Dato m (auto)</label><div class="input" style="background:#eef2ff; color:var(--primary-600); border:1px dashed #c3ccff"><span>1.0000</span></div><div class="hint">tan(θ/2)</div></div>
+            <div class="field"><label>Coeficiente Cd (auto)</label><div class="input" style="background:#eef2ff; color:var(--primary-600); border:1px dashed #c3ccff"><span>0.58</span></div><div class="hint">típico 0.58</div></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">¿Qué deseas calcular?</div>
+          <div class="seg">
+            <div class="opt active"><span class="swatch"></span>Caudal (Q)</div>
+            <div class="opt"><span class="swatch"></span>Carga (H)</div>
+          </div>
+        </div>
+
+        <div class="btn btn-primary btn-block" style="margin:8px 0">▦ Calcular</div>
+
+        <div class="result">
+          <div class="row"><span class="k">Caudal calculado</span><span class="check">✓</span></div>
+          <div><span class="v mono">0.0075</span><span class="unit">m³/s</span></div>
+          <div class="break">
+            <div class="line"><span>m = tan(θ/2)</span><b>1.0000</b></div>
+            <div class="line"><span>Cd (asumido)</span><b>0.58</b></div>
+            <div class="line"><span>H^(5/2)</span><b>0.008712</b></div>
+          </div>
+        </div>
+
+        <div class="actions">
+          <div class="btn btn-ghost">⌫ Limpiar</div>
+          <div class="btn btn-success">📄 Reporte</div>
+          <div class="btn btn-danger-ghost full">← Regresar al menú</div>
+        </div>
+      </div>
+      <div class="tabbar">
+        <div class="tab">⌂ Inicio</div>
+        <div class="tab active">▦ Cálculo</div>
+        <div class="tab">📈 Curva</div>
+        <div class="tab">⚙ Ajustes</div>
+      </div>
+    </div>
+    <div class="notes">
+      <div class="kicker">Módulo 2</div>
+      <h2>Triangular (V-notch).</h2>
+      <p class="lede">Vertedero de pared delgada con sección triangular. El usuario selecciona el ángulo de abertura θ entre presets comunes (30°, 45°, 60°, 90°, 120°). El sistema calcula m = tan(θ/2) automáticamente y asume Cd ≈ 0.58.</p>
+      <div class="formula-card">
+        <div style="font-size:11px; color:var(--muted); font-weight:600; letter-spacing:.08em; text-transform:uppercase">Ecuación principal</div>
+        <div class="eq">Q = (8/15) · Cd · √(2g) · tan(θ/2) · H^(5/2)</div>
+      </div>
+      <div class="grid" style="margin-top:14px">
+        <div class="item">
+          <div class="h">Campos auto-calculados</div>
+          <div class="b">m y Cd aparecen con fondo punteado azul para indicar lectura sólo: el usuario los ve pero no los edita.</div>
+        </div>
+        <div class="item">
+          <div class="h">Selector de ángulo</div>
+          <div class="b">Dropdown con 5 valores preestablecidos. El 90° está marcado como estándar.</div>
+        </div>
+        <div class="item">
+          <div class="h">Sensibilidad a H</div>
+          <div class="b">El exponente 5/2 hace al triangular muy sensible a la carga — el desglose lo expone en la tarjeta.</div>
+        </div>
+        <div class="item">
+          <div class="h">Mismo patrón visual</div>
+          <div class="b">Reutiliza el mismo layout que rectangular para mantener coherencia entre módulos.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRAPEZOIDAL ============ -->
+<section class="section-page">
+  <div class="page-header">
+    <div class="label">04 · Vertedero trapezoidal</div>
+    <div class="num">VertCalcPro / Trapezoidal</div>
+  </div>
+  <div class="layout">
+    <div class="app-frame">
+      <div class="app-top"><span><span class="dot"></span>VertCalc Pro · v2</span><span>Trapezoidal</span></div>
+      <div class="screen">
+        <div class="page-head">
+          <div class="iconbtn">←</div>
+          <div class="title">
+            <h2>Vertedero Trapezoidal</h2>
+            <div class="formula">Q = 1.859 · b · H^(3/2) (Cipolletti)</div>
+          </div>
+          <div style="width:34px"></div>
+        </div>
+        <div class="stepper"><div class="step done"></div><div class="step done"></div><div class="step done"></div></div>
+        <div class="stepper-labels"><span>Datos</span><span>Cálculo</span><span>Resultado</span></div>
+
+        <div class="card">
+          <div class="card-title">Datos de entrada</div>
+          <div class="diagram">
+            <svg viewBox="0 0 260 120" width="100%" style="max-width:240px">
+              <path d="M10 95 L80 95 L110 35 L150 35 L180 95 L250 95" stroke="#2f56ff" stroke-width="2" fill="none"></path>
+              <path d="M10 95 L250 95" stroke="#b9c4e9" stroke-dasharray="3 3"></path>
+              <path d="M110 35 L150 35" stroke="#0f1626" stroke-width="1"></path>
+              <text x="130" y="28" font-family="JetBrains Mono" font-size="10" text-anchor="middle" fill="#3b455c">b</text>
+              <path d="M95 35 L95 95" stroke="#8892a8" stroke-dasharray="2 3"></path>
+              <text x="80" y="68" font-family="JetBrains Mono" font-size="10" fill="#3b455c">H</text>
+              <path d="M110 35 L80 95" stroke="#a3aac0" stroke-dasharray="2 2"></path>
+              <text x="70" y="86" font-family="JetBrains Mono" font-size="9" fill="#6b7590">1:4</text>
+            </svg>
+          </div>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:8px">
+            <div class="field"><label>Cresta b</label><div class="input"><span>0.030</span><span class="suffix">m</span></div></div>
+            <div class="field"><label>Carga H</label><div class="input"><span>0.150</span><span class="suffix">m</span></div></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">¿Qué deseas calcular?</div>
+          <div class="seg">
+            <div class="opt active"><span class="swatch"></span>Caudal (Q)</div>
+            <div class="opt"><span class="swatch"></span>Carga (H)</div>
+          </div>
+        </div>
+
+        <div class="btn btn-primary btn-block" style="margin:8px 0">▦ Calcular</div>
+
+        <div class="result">
+          <div class="row"><span class="k">Caudal calculado</span><span class="check">✓</span></div>
+          <div><span class="v mono">0.0032</span><span class="unit">m³/s</span></div>
+          <div class="break">
+            <div class="line"><span>Constante (Cipolletti)</span><b>1.859</b></div>
+            <div class="line"><span>b</span><b>0.030 m</b></div>
+            <div class="line"><span>H^(3/2)</span><b>0.05809</b></div>
+          </div>
+        </div>
+
+        <div class="actions">
+          <div class="btn btn-ghost">⌫ Limpiar</div>
+          <div class="btn btn-success">📄 Reporte</div>
+          <div class="btn btn-danger-ghost full">← Regresar al menú</div>
+        </div>
+      </div>
+      <div class="tabbar">
+        <div class="tab">⌂ Inicio</div>
+        <div class="tab active">▦ Cálculo</div>
+        <div class="tab">📈 Curva</div>
+        <div class="tab">⚙ Ajustes</div>
+      </div>
+    </div>
+    <div class="notes">
+      <div class="kicker">Módulo 3</div>
+      <h2>Trapezoidal (Cipolletti).</h2>
+      <p class="lede">Vertedero de Cipolletti con paredes inclinadas a 1:4 (1 horizontal por cada 4 verticales). Esta inclinación compensa exactamente la contracción lateral, simplificando la fórmula a una constante única.</p>
+      <div class="formula-card">
+        <div style="font-size:11px; color:var(--muted); font-weight:600; letter-spacing:.08em; text-transform:uppercase">Ecuación principal</div>
+        <div class="eq">Q = 1.859 · b · H^(3/2)</div>
+      </div>
+      <div class="grid" style="margin-top:14px">
+        <div class="item">
+          <div class="h">Diagrama esquemático</div>
+          <div class="b">SVG vectorial muestra b, H y la pendiente 1:4 característica. Ayuda a interpretar correctamente las variables.</div>
+        </div>
+        <div class="item">
+          <div class="h">Sólo dos parámetros</div>
+          <div class="b">Es el módulo más simple: cresta b y carga H. Sin coeficientes ni contracciones.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CURVE ============ -->
+<section class="section-page">
+  <div class="page-header">
+    <div class="label">05 · Curva H vs Q</div>
+    <div class="num">VertCalcPro / Curva</div>
+  </div>
+  <div class="layout">
+    <div class="app-frame">
+      <div class="app-top"><span><span class="dot"></span>VertCalc Pro · v2</span><span>Curva H-Q</span></div>
+      <div class="screen">
+        <div class="page-head">
+          <div class="iconbtn">←</div>
+          <div class="title">
+            <h2>Curva H vs Q</h2>
+            <div class="formula">Q = a · H^n  (ajuste potencial)</div>
+          </div>
+          <div style="width:34px"></div>
+        </div>
+        <div class="stepper"><div class="step done"></div><div class="step done"></div><div class="step done"></div></div>
+        <div class="stepper-labels"><span>Datos</span><span>Cálculo</span><span>Resultado</span></div>
+
+        <div class="card">
+          <div class="card-title">Ingreso de puntos</div>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px">
+            <div class="field"><label>H</label><div class="input"><span class="placeholder">0.150</span><span class="suffix">m</span></div></div>
+            <div class="field"><label>Q</label><div class="input"><span class="placeholder">0.022</span><span class="suffix">m³/s</span></div></div>
+          </div>
+          <div class="btn btn-primary btn-block" style="margin-top:8px">+ Agregar punto</div>
+          <div class="eyebrow" style="margin-top:12px">Puntos (4)</div>
+          <div class="points">
+            <div class="point"><span class="idx">1</span><div class="vals"><span>H=<b>0.050</b></span><span>Q=<b>0.0030</b></span></div><span style="color:var(--muted)">🗑</span></div>
+            <div class="point"><span class="idx">2</span><div class="vals"><span>H=<b>0.100</b></span><span>Q=<b>0.0100</b></span></div><span style="color:var(--muted)">🗑</span></div>
+            <div class="point"><span class="idx">3</span><div class="vals"><span>H=<b>0.150</b></span><span>Q=<b>0.0220</b></span></div><span style="color:var(--muted)">🗑</span></div>
+            <div class="point"><span class="idx">4</span><div class="vals"><span>H=<b>0.200</b></span><span>Q=<b>0.0380</b></span></div><span style="color:var(--muted)">🗑</span></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px">
+            <div class="card-title" style="margin:0">Gráfica</div>
+            <span class="formula-chip">Q = 1.812·H^1.84</span>
+          </div>
+          <div class="chart-box">
+            <svg viewBox="0 0 340 180" preserveAspectRatio="none">
+              <line x1="38" x2="326" y1="20" y2="20" stroke="#e5e8f0"></line>
+              <line x1="38" x2="326" y1="60" y2="60" stroke="#e5e8f0"></line>
+              <line x1="38" x2="326" y1="100" y2="100" stroke="#e5e8f0"></line>
+              <line x1="38" x2="326" y1="140" y2="140" stroke="#e5e8f0"></line>
+              <text x="32" y="22" font-size="9" text-anchor="end" fill="#8892a8" font-family="JetBrains Mono">0.044</text>
+              <text x="32" y="62" font-size="9" text-anchor="end" fill="#8892a8" font-family="JetBrains Mono">0.033</text>
+              <text x="32" y="102" font-size="9" text-anchor="end" fill="#8892a8" font-family="JetBrains Mono">0.022</text>
+              <text x="32" y="142" font-size="9" text-anchor="end" fill="#8892a8" font-family="JetBrains Mono">0.011</text>
+              <line x1="38" x2="38" y1="20" y2="152" stroke="#d5dae6"></line>
+              <line x1="38" x2="326" y1="152" y2="152" stroke="#d5dae6"></line>
+              <text x="40" y="14" font-size="10" fill="#6b7590" font-weight="600">Q (m³/s)</text>
+              <text x="320" y="174" font-size="10" fill="#6b7590" font-weight="600" text-anchor="end">H (m)</text>
+              <path d="M38 152 C 80 152, 130 130, 180 100 S 280 40, 326 22" stroke="#2f56ff" stroke-width="2" fill="none"></path>
+              <circle cx="78" cy="142" r="5" fill="#fff" stroke="#2f56ff" stroke-width="2"></circle>
+              <circle cx="138" cy="115" r="5" fill="#fff" stroke="#2f56ff" stroke-width="2"></circle>
+              <circle cx="208" cy="76" r="5" fill="#fff" stroke="#2f56ff" stroke-width="2"></circle>
+              <circle cx="276" cy="36" r="5" fill="#fff" stroke="#2f56ff" stroke-width="2"></circle>
+            </svg>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">Búsqueda en la curva</div>
+          <div style="display:grid; grid-template-columns:1fr auto; gap:6px; align-items:end; margin-bottom:8px">
+            <div class="field" style="margin:0"><label>Dado Q → obtener H</label><div class="input"><span>0.015</span><span class="suffix">m³/s</span></div></div>
+            <div class="btn btn-ghost">🔍 Buscar</div>
+          </div>
+          <div class="result" style="padding:10px">
+            <div class="row"><span class="k">H interpolado</span><span class="check">✓</span></div>
+            <div><span class="v mono" style="font-size:20px">0.1235</span><span class="unit">m</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="tabbar">
+        <div class="tab">⌂ Inicio</div>
+        <div class="tab">▦ Cálculo</div>
+        <div class="tab active">📈 Curva</div>
+        <div class="tab">⚙ Ajustes</div>
+      </div>
+    </div>
+    <div class="notes">
+      <div class="kicker">Módulo 4</div>
+      <h2>Curva H vs Q.</h2>
+      <p class="lede">Permite cargar pares experimentales (H, Q), ajustar una curva potencial Q = a·Hⁿ por mínimos cuadrados en escala log-log y luego interpolar bidireccionalmente sobre la curva ajustada.</p>
+      <div class="formula-card">
+        <div style="font-size:11px; color:var(--muted); font-weight:600; letter-spacing:.08em; text-transform:uppercase">Ajuste de curva</div>
+        <div class="eq">log Q = log a + n · log H  ⟹  Q = a · Hⁿ</div>
+      </div>
+      <div class="grid" style="margin-top:14px">
+        <div class="item">
+          <div class="h">Lista editable de puntos</div>
+          <div class="b">Cada punto puede eliminarse individualmente. La lista se ordena automáticamente por H ascendente.</div>
+        </div>
+        <div class="item">
+          <div class="h">Gráfica SVG nativa</div>
+          <div class="b">Sin librerías externas. Ejes con grilla suave, puntos como círculos y curva ajustada continua.</div>
+        </div>
+        <div class="item">
+          <div class="h">Chip de ecuación</div>
+          <div class="b">Al ajustar la curva, aparece el chip con la ecuación resultante (a, n) en monoespaciada.</div>
+        </div>
+        <div class="item">
+          <div class="h">Búsqueda bidireccional</div>
+          <div class="b">Resuelve H dado Q, o Q dado H, contra la curva ajustada. Resultado en tarjeta verde compacta.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-note">
+    <span>VertCalc Pro · Diseño de aplicación</span>
+    <span>5 / 6 · Curva H vs Q</span>
+  </div>
+</section>
+
+<!-- ============ SETTINGS ============ -->
+<section class="section-page">
+  <div class="page-header">
+    <div class="label">06 · Ajustes</div>
+    <div class="num">VertCalcPro / Settings</div>
+  </div>
+  <div class="layout">
+    <div class="app-frame">
+      <div class="app-top"><span><span class="dot"></span>VertCalc Pro · v2</span><span>Ajustes</span></div>
+      <div class="screen">
+        <div class="page-head">
+          <div class="iconbtn">←</div>
+          <div class="title">
+            <h2>Ajustes</h2>
+            <div class="formula">Personalización · Accesibilidad</div>
+          </div>
+          <div style="width:34px"></div>
+        </div>
+        <div class="stepper"><div class="step done"></div><div class="step done"></div><div class="step done"></div></div>
+        <div class="stepper-labels"><span>Datos</span><span>Cálculo</span><span>Resultado</span></div>
+
+        <div class="card">
+          <div class="card-title">Tamaño de texto</div>
+          <div class="seg" style="grid-template-columns:1fr 1fr 1fr">
+            <div class="opt active"><span style="font-size:13px; font-weight:600">Aa</span> Normal</div>
+            <div class="opt"><span style="font-size:15px; font-weight:600">Aa</span> Grande</div>
+            <div class="opt"><span style="font-size:18px; font-weight:600">Aa</span> Extra</div>
+          </div>
+          <div class="hint" style="margin-top:8px; font-size:11px; color:var(--muted-2)">Aumenta la legibilidad en campo. Afecta a toda la app.</div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">Modo de visualización</div>
+          <div class="seg">
+            <div class="opt active"><span class="swatch"></span>Normal</div>
+            <div class="opt"><span class="swatch"></span>Alto contraste</div>
+          </div>
+          <div style="margin-top:12px; padding:14px; border-radius:12px; background:#fff; border:1px solid var(--border)">
+            <div style="font-size:11px; opacity:.7; font-weight:600; letter-spacing:.08em; text-transform:uppercase; margin-bottom:4px">Vista previa</div>
+            <div style="font-size:14px; font-weight:600">0.0021 m³/s</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">Unidades</div>
+          <div class="seg">
+            <div class="opt active"><span class="swatch"></span>SI (m, m³/s)</div>
+            <div class="opt"><span class="swatch"></span>US (ft, cfs)</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px">
+            <div class="card-title" style="margin:0">Precisión numérica</div>
+            <span class="formula-chip">4 decimales</span>
+          </div>
+          <div style="height:6px; background:var(--surface-2); border-radius:999px; position:relative">
+            <div style="position:absolute; left:0; top:0; height:100%; width:50%; background:var(--primary); border-radius:999px"></div>
+            <div style="position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:16px; height:16px; background:#fff; border:2px solid var(--primary); border-radius:999px"></div>
+          </div>
+          <div style="display:flex; justify-content:space-between; font-size:10px; color:var(--muted); margin-top:8px">
+            <span>2</span><span>3</span><span>4</span><span>5</span><span>6</span>
+          </div>
+          <div class="hint" style="margin-top:8px; font-size:11px; color:var(--muted-2)">Ej. 0.0021 m³/s</div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">Sobre</div>
+          <div style="display:flex; flex-direction:column; gap:8px; font-size:12px; color:var(--ink-2)">
+            <div style="display:flex; justify-content:space-between"><span>Versión</span><b class="mono">2.0.1</b></div>
+            <div style="display:flex; justify-content:space-between"><span>Última sync</span><b class="mono">26 abr 2026</b></div>
+            <div style="display:flex; justify-content:space-between"><span>Cálculos guardados</span><b class="mono">14</b></div>
+          </div>
+        </div>
+
+        <div class="btn btn-success btn-block" style="margin-bottom:6px">✓ Guardar preferencias</div>
+        <div class="btn btn-danger-ghost btn-block">← Regresar</div>
+      </div>
+      <div class="tabbar">
+        <div class="tab">⌂ Inicio</div>
+        <div class="tab">▦ Cálculo</div>
+        <div class="tab">📈 Curva</div>
+        <div class="tab active">⚙ Ajustes</div>
+      </div>
+    </div>
+    <div class="notes">
+      <div class="kicker">Módulo 6</div>
+      <h2>Ajustes y accesibilidad.</h2>
+      <p class="lede">Centro de personalización: tamaño de texto, modo de contraste, sistema de unidades y precisión numérica. Cada control aplica de inmediato sobre el resto de la app.</p>
+      <div class="formula-card">
+        <div style="font-size:11px; color:var(--muted); font-weight:600; letter-spacing:.08em; text-transform:uppercase">Filosofía</div>
+        <div class="eq" style="font-size:13px">Mínimo de opciones, máxima utilidad en campo.</div>
+      </div>
+      <div class="grid" style="margin-top:14px">
+        <div class="item">
+          <div class="h">Tamaño de texto</div>
+          <div class="b">Tres niveles (Normal / Grande / Extra). Útil para uso con guantes o exposición solar fuerte.</div>
+        </div>
+        <div class="item">
+          <div class="h">Alto contraste</div>
+          <div class="b">Modo accesible para visión reducida. Mantiene la jerarquía y semántica del color primario.</div>
+        </div>
+        <div class="item">
+          <div class="h">Sistema de unidades</div>
+          <div class="b">SI (metros, m³/s) o US (pies, cfs). Conversión automática en todos los módulos.</div>
+        </div>
+        <div class="item">
+          <div class="h">Precisión numérica</div>
+          <div class="b">Slider de 2 a 6 decimales con vista previa en vivo del formato resultante.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-note">
+    <span>VertCalc Pro · Diseño de aplicación</span>
+    <span>6 / 6 · Ajustes</span>
+  </div>
+</section>
+
+</div>
+
+<script>
+  // Wait for fonts and a short delay before printing
+  window.addEventListener('load', function(){
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(function(){
+        setTimeout(function(){ window.print(); }, 500);
+      });
+    } else {
+      setTimeout(function(){ window.print(); }, 800);
+    }
+  });
+</script>
+
+
+</body></html>
